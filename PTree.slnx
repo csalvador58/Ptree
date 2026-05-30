@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PTree.Tests/PTree.Tests.csproj" />
+  <Project Path="PTree/PTree.csproj" />
+</Solution>
